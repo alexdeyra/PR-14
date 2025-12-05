@@ -1,0 +1,999 @@
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\EF_Core.exe
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\EF_Core.deps.json
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\EF_Core.runtimeconfig.json
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\EF_Core.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\EF_Core.pdb
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\MaterialDesignColors.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\MaterialDesignThemes.Wpf.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\Microsoft.Xaml.Behaviors.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\System.Diagnostics.DiagnosticSource.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\obj\Debug\net8.0-windows\EF_Core.csproj.AssemblyReference.cache
+C:\Users\st310-07\Documents\Плоских\EF_Core\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\st310-07\Documents\Плоских\EF_Core\obj\Debug\net8.0-windows\Pages\Main.g.cs
+C:\Users\st310-07\Documents\Плоских\EF_Core\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\st310-07\Documents\Плоских\EF_Core\obj\Debug\net8.0-windows\EF_Core_Content.g.cs
+C:\Users\st310-07\Documents\Плоских\EF_Core\obj\Debug\net8.0-windows\EF_Core_MarkupCompile.cache
+C:\Users\st310-07\Documents\Плоских\EF_Core\obj\Debug\net8.0-windows\EF_Core_MarkupCompile.lref
+C:\Users\st310-07\Documents\Плоских\EF_Core\obj\Debug\net8.0-windows\App.baml
+C:\Users\st310-07\Documents\Плоских\EF_Core\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\st310-07\Documents\Плоских\EF_Core\obj\Debug\net8.0-windows\Pages\Main.baml
+C:\Users\st310-07\Documents\Плоских\EF_Core\obj\Debug\net8.0-windows\EF_Core.g.resources
+C:\Users\st310-07\Documents\Плоских\EF_Core\obj\Debug\net8.0-windows\EF_Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\st310-07\Documents\Плоских\EF_Core\obj\Debug\net8.0-windows\EF_Core.AssemblyInfoInputs.cache
+C:\Users\st310-07\Documents\Плоских\EF_Core\obj\Debug\net8.0-windows\EF_Core.AssemblyInfo.cs
+C:\Users\st310-07\Documents\Плоских\EF_Core\obj\Debug\net8.0-windows\EF_Core.csproj.CoreCompileInputs.cache
+C:\Users\st310-07\Documents\Плоских\EF_Core\obj\Debug\net8.0-windows\EF_Core.sourcelink.json
+C:\Users\st310-07\Documents\Плоских\EF_Core\obj\Debug\net8.0-windows\EF_Core.csproj.Up2Date
+C:\Users\st310-07\Documents\Плоских\EF_Core\obj\Debug\net8.0-windows\EF_Core.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\obj\Debug\net8.0-windows\refint\EF_Core.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\obj\Debug\net8.0-windows\EF_Core.pdb
+C:\Users\st310-07\Documents\Плоских\EF_Core\obj\Debug\net8.0-windows\EF_Core.genruntimeconfig.cache
+C:\Users\st310-07\Documents\Плоских\EF_Core\obj\Debug\net8.0-windows\ref\EF_Core.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\Azure.Core.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\Azure.Identity.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\Humanizer.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\Microsoft.Build.Locator.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyModel.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\Microsoft.Identity.Client.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Logging.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Tokens.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\Microsoft.SqlServer.Server.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\Mono.TextTemplating.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\System.ClientModel.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\System.Composition.AttributedModel.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\System.Composition.Convention.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\System.Composition.Hosting.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\System.Composition.Runtime.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\System.Composition.TypedParts.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\System.Formats.Asn1.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\System.IO.Pipelines.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\System.Memory.Data.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\System.Runtime.Caching.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\System.Text.Encodings.Web.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\System.Text.Json.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\bin\Debug\net8.0-windows\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\obj\Debug\net8.0-windows\Pages\Add_User.g.cs
+C:\Users\st310-07\Documents\Плоских\EF_Core\obj\Debug\net8.0-windows\Pages\Add_User.baml
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\obj\Debug\net8.0-windows\EF_Core.csproj.AssemblyReference.cache
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\obj\Debug\net8.0-windows\Rules\Convertors\test.baml
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\obj\Debug\net8.0-windows\Styles\UI\ListView.baml
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\obj\Debug\net8.0-windows\Styles\UI\TextBox.baml
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\obj\Debug\net8.0-windows\Pages\Add_User.g.cs
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\obj\Debug\net8.0-windows\Pages\Main.g.cs
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\obj\Debug\net8.0-windows\EF_Core_Content.g.cs
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\obj\Debug\net8.0-windows\GeneratedInternalTypeHelper.g.cs
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\obj\Debug\net8.0-windows\EF_Core_MarkupCompile.cache
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\obj\Debug\net8.0-windows\EF_Core_MarkupCompile.lref
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\EF_Core.exe
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\EF_Core.deps.json
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\EF_Core.runtimeconfig.json
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\EF_Core.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\EF_Core.pdb
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\Azure.Core.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\Azure.Identity.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\Humanizer.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\MaterialDesignColors.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\MaterialDesignThemes.Wpf.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\Microsoft.Build.Locator.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyModel.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\Microsoft.Identity.Client.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Logging.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Tokens.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\Microsoft.SqlServer.Server.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\Microsoft.Xaml.Behaviors.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\Mono.TextTemplating.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\System.ClientModel.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\System.Composition.AttributedModel.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\System.Composition.Convention.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\System.Composition.Hosting.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\System.Composition.Runtime.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\System.Composition.TypedParts.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\System.Diagnostics.DiagnosticSource.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\System.Formats.Asn1.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\System.IO.Pipelines.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\System.Memory.Data.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\System.Runtime.Caching.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\System.Text.Encodings.Web.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\System.Text.Json.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\bin\Debug\net8.0-windows\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\obj\Debug\net8.0-windows\App.baml
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\obj\Debug\net8.0-windows\Pages\Add_User.baml
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\obj\Debug\net8.0-windows\Pages\Main.baml
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\obj\Debug\net8.0-windows\EF_Core.g.resources
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\obj\Debug\net8.0-windows\EF_Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\obj\Debug\net8.0-windows\EF_Core.AssemblyInfoInputs.cache
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\obj\Debug\net8.0-windows\EF_Core.AssemblyInfo.cs
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\obj\Debug\net8.0-windows\EF_Core.csproj.CoreCompileInputs.cache
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\obj\Debug\net8.0-windows\EF_Core.sourcelink.json
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\obj\Debug\net8.0-windows\EF_Core.csproj.Up2Date
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\obj\Debug\net8.0-windows\EF_Core.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\obj\Debug\net8.0-windows\refint\EF_Core.dll
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\obj\Debug\net8.0-windows\EF_Core.pdb
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\obj\Debug\net8.0-windows\EF_Core.genruntimeconfig.cache
+C:\Users\mumlul\Desktop\TRPO_12\EF_Core_Trpo_12\obj\Debug\net8.0-windows\ref\EF_Core.dll
+C:\Users\st310-07\Documents\Плоских\EF_Core\obj\Debug\net8.0-windows\Rules\Convertors\test.baml
+C:\Users\st310-07\Documents\Плоских\EF_Core\obj\Debug\net8.0-windows\Styles\UI\ListView.baml
+C:\Users\st310-07\Documents\Плоских\EF_Core\obj\Debug\net8.0-windows\Styles\UI\TextBox.baml
+C:\Users\st310-07\Documents\Плоских\EF_Core\obj\Debug\net8.0-windows\GeneratedInternalTypeHelper.g.cs
+C:\Users\st310-07\Documents\Плоских\EF_Core\obj\Debug\net8.0-windows\Styles\UI\DataPicker.baml
+C:\Users\st310-07\Documents\Плоских\EF_Core\obj\Debug\net8.0-windows\Styles\UI\StackPanel.baml
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\EF_Core.exe
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\EF_Core.deps.json
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\EF_Core.runtimeconfig.json
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\EF_Core.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\EF_Core.pdb
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\Azure.Core.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\Azure.Identity.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\Humanizer.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\MaterialDesignColors.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\MaterialDesignThemes.Wpf.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\Microsoft.Build.Locator.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyModel.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\Microsoft.Identity.Client.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Logging.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Tokens.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\Microsoft.SqlServer.Server.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\Microsoft.Xaml.Behaviors.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\Mono.TextTemplating.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\System.ClientModel.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\System.Composition.AttributedModel.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\System.Composition.Convention.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\System.Composition.Hosting.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\System.Composition.Runtime.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\System.Composition.TypedParts.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\System.Diagnostics.DiagnosticSource.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\System.Formats.Asn1.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\System.IO.Pipelines.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\System.Memory.Data.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\System.Runtime.Caching.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\System.Text.Encodings.Web.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\System.Text.Json.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\bin\Debug\net8.0-windows\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\obj\Debug\net8.0-windows\EF_Core.csproj.AssemblyReference.cache
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\obj\Debug\net8.0-windows\Rules\Convertors\test.baml
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\obj\Debug\net8.0-windows\Styles\UI\DataPicker.baml
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\obj\Debug\net8.0-windows\Styles\UI\ListView.baml
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\obj\Debug\net8.0-windows\Styles\UI\StackPanel.baml
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\obj\Debug\net8.0-windows\Styles\UI\TextBox.baml
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\obj\Debug\net8.0-windows\Pages\Add_User.g.cs
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\obj\Debug\net8.0-windows\Pages\Main.g.cs
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\obj\Debug\net8.0-windows\EF_Core_Content.g.cs
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\obj\Debug\net8.0-windows\GeneratedInternalTypeHelper.g.cs
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\obj\Debug\net8.0-windows\EF_Core_MarkupCompile.cache
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\obj\Debug\net8.0-windows\EF_Core_MarkupCompile.lref
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\obj\Debug\net8.0-windows\App.baml
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\obj\Debug\net8.0-windows\Pages\Add_User.baml
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\obj\Debug\net8.0-windows\Pages\Main.baml
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\obj\Debug\net8.0-windows\EF_Core.g.resources
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\obj\Debug\net8.0-windows\EF_Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\obj\Debug\net8.0-windows\EF_Core.AssemblyInfoInputs.cache
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\obj\Debug\net8.0-windows\EF_Core.AssemblyInfo.cs
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\obj\Debug\net8.0-windows\EF_Core.csproj.CoreCompileInputs.cache
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\obj\Debug\net8.0-windows\EF_Core.sourcelink.json
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\obj\Debug\net8.0-windows\EF_Core.csproj.Up2Date
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\obj\Debug\net8.0-windows\EF_Core.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\obj\Debug\net8.0-windows\refint\EF_Core.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\obj\Debug\net8.0-windows\EF_Core.pdb
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\obj\Debug\net8.0-windows\EF_Core.genruntimeconfig.cache
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\obj\Debug\net8.0-windows\ref\EF_Core.dll
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\obj\Debug\net8.0-windows\Pages\View_Role.g.cs
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\obj\Debug\net8.0-windows\Pages\User_Profile.g.cs
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\obj\Debug\net8.0-windows\Pages\User_Profile.baml
+C:\Users\mumlul\Desktop\trpo_13\EF_Core_Trpo_12\obj\Debug\net8.0-windows\Pages\View_Role.baml
+C:\Users\st310-07\Documents\Плоских\EF_Core\obj\Debug\net8.0-windows\Pages\User_Profile.g.cs
+C:\Users\st310-07\Documents\Плоских\EF_Core\obj\Debug\net8.0-windows\Pages\View_Role.g.cs
+C:\Users\st310-07\Documents\Плоских\EF_Core\obj\Debug\net8.0-windows\Pages\User_Profile.baml
+C:\Users\st310-07\Documents\Плоских\EF_Core\obj\Debug\net8.0-windows\Pages\View_Role.baml
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\obj\Debug\net8.0-windows\EF_Core.csproj.AssemblyReference.cache
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\obj\Debug\net8.0-windows\Rules\Convertors\test.baml
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\obj\Debug\net8.0-windows\Styles\UI\DataPicker.baml
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\obj\Debug\net8.0-windows\Styles\UI\ListView.baml
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\obj\Debug\net8.0-windows\Styles\UI\StackPanel.baml
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\obj\Debug\net8.0-windows\Styles\UI\TextBox.baml
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\obj\Debug\net8.0-windows\Pages\Main.g.cs
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\obj\Debug\net8.0-windows\Pages\User_Profile.g.cs
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\obj\Debug\net8.0-windows\Pages\View_Role.g.cs
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\obj\Debug\net8.0-windows\EF_Core_Content.g.cs
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\obj\Debug\net8.0-windows\GeneratedInternalTypeHelper.g.cs
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\obj\Debug\net8.0-windows\EF_Core_MarkupCompile.cache
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\obj\Debug\net8.0-windows\EF_Core_MarkupCompile.lref
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\EF_Core.exe
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\EF_Core.deps.json
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\EF_Core.runtimeconfig.json
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\EF_Core.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\EF_Core.pdb
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\Azure.Core.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\Azure.Identity.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\Humanizer.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\MaterialDesignColors.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\MaterialDesignThemes.Wpf.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\Microsoft.Build.Locator.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyModel.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\Microsoft.Identity.Client.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Logging.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Tokens.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\Microsoft.SqlServer.Server.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\Microsoft.Xaml.Behaviors.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\Mono.TextTemplating.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\System.ClientModel.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\System.Composition.AttributedModel.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\System.Composition.Convention.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\System.Composition.Hosting.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\System.Composition.Runtime.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\System.Composition.TypedParts.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\System.Diagnostics.DiagnosticSource.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\System.Formats.Asn1.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\System.IO.Pipelines.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\System.Memory.Data.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\System.Runtime.Caching.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\System.Text.Encodings.Web.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\System.Text.Json.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\bin\Debug\net8.0-windows\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\obj\Debug\net8.0-windows\Pages\Add_User.g.cs
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\obj\Debug\net8.0-windows\App.baml
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\obj\Debug\net8.0-windows\Pages\Add_User.baml
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\obj\Debug\net8.0-windows\Pages\Main.baml
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\obj\Debug\net8.0-windows\Pages\User_Profile.baml
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\obj\Debug\net8.0-windows\Pages\View_Role.baml
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\obj\Debug\net8.0-windows\EF_Core.g.resources
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\obj\Debug\net8.0-windows\EF_Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\obj\Debug\net8.0-windows\EF_Core.AssemblyInfoInputs.cache
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\obj\Debug\net8.0-windows\EF_Core.AssemblyInfo.cs
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\obj\Debug\net8.0-windows\EF_Core.csproj.CoreCompileInputs.cache
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\obj\Debug\net8.0-windows\EF_Core.csproj.Up2Date
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\obj\Debug\net8.0-windows\EF_Core.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\obj\Debug\net8.0-windows\refint\EF_Core.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\obj\Debug\net8.0-windows\EF_Core.pdb
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\obj\Debug\net8.0-windows\EF_Core.genruntimeconfig.cache
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\obj\Debug\net8.0-windows\ref\EF_Core.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\obj\Debug\net8.0-windows\Pages\RoleUsers.g.cs
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-master\obj\Debug\net8.0-windows\Pages\RoleUsers.baml
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\EF_Core.exe
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\EF_Core.deps.json
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\EF_Core.runtimeconfig.json
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\EF_Core.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\EF_Core.pdb
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\Azure.Core.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\Azure.Identity.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\Humanizer.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\MaterialDesignColors.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\MaterialDesignThemes.Wpf.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\Microsoft.Build.Locator.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyModel.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\Microsoft.Identity.Client.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Logging.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Tokens.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\Microsoft.SqlServer.Server.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\Microsoft.Xaml.Behaviors.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\Mono.TextTemplating.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\System.ClientModel.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\System.Composition.AttributedModel.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\System.Composition.Convention.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\System.Composition.Hosting.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\System.Composition.Runtime.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\System.Composition.TypedParts.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\System.Diagnostics.DiagnosticSource.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\System.Formats.Asn1.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\System.IO.Pipelines.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\System.Memory.Data.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\System.Runtime.Caching.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\System.Text.Encodings.Web.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\System.Text.Json.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\bin\Debug\net8.0-windows\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\obj\Debug\net8.0-windows\EF_Core.csproj.AssemblyReference.cache
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\obj\Debug\net8.0-windows\Rules\Convertors\test.baml
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\obj\Debug\net8.0-windows\Styles\UI\DataPicker.baml
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\obj\Debug\net8.0-windows\Styles\UI\ListView.baml
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\obj\Debug\net8.0-windows\Styles\UI\StackPanel.baml
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\obj\Debug\net8.0-windows\Styles\UI\TextBox.baml
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\obj\Debug\net8.0-windows\Pages\Add_User.g.cs
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\obj\Debug\net8.0-windows\Pages\Main.g.cs
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\obj\Debug\net8.0-windows\Pages\RoleUsers.g.cs
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\obj\Debug\net8.0-windows\Pages\User_Profile.g.cs
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\obj\Debug\net8.0-windows\Pages\View_Role.g.cs
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\obj\Debug\net8.0-windows\EF_Core_Content.g.cs
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\obj\Debug\net8.0-windows\GeneratedInternalTypeHelper.g.cs
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\obj\Debug\net8.0-windows\EF_Core_MarkupCompile.cache
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\obj\Debug\net8.0-windows\EF_Core_MarkupCompile.lref
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\obj\Debug\net8.0-windows\App.baml
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\obj\Debug\net8.0-windows\Pages\Add_User.baml
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\obj\Debug\net8.0-windows\Pages\Main.baml
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\obj\Debug\net8.0-windows\Pages\RoleUsers.baml
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\obj\Debug\net8.0-windows\Pages\User_Profile.baml
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\obj\Debug\net8.0-windows\Pages\View_Role.baml
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\obj\Debug\net8.0-windows\EF_Core.g.resources
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\obj\Debug\net8.0-windows\EF_Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\obj\Debug\net8.0-windows\EF_Core.AssemblyInfoInputs.cache
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\obj\Debug\net8.0-windows\EF_Core.AssemblyInfo.cs
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\obj\Debug\net8.0-windows\EF_Core.csproj.CoreCompileInputs.cache
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\obj\Debug\net8.0-windows\EF_Core.csproj.Up2Date
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\obj\Debug\net8.0-windows\EF_Core.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\obj\Debug\net8.0-windows\refint\EF_Core.dll
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\obj\Debug\net8.0-windows\EF_Core.pdb
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\obj\Debug\net8.0-windows\EF_Core.genruntimeconfig.cache
+C:\Users\shugu\OneDrive\Рабочий стол\EF_Core_Trpo_12-13\obj\Debug\net8.0-windows\ref\EF_Core.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\obj\Debug\net8.0-windows\EF_Core.csproj.AssemblyReference.cache
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\obj\Debug\net8.0-windows\Rules\Convertors\test.baml
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\obj\Debug\net8.0-windows\Styles\UI\DataPicker.baml
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\obj\Debug\net8.0-windows\Styles\UI\ListView.baml
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\obj\Debug\net8.0-windows\Styles\UI\StackPanel.baml
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\obj\Debug\net8.0-windows\Styles\UI\TextBox.baml
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\obj\Debug\net8.0-windows\Pages\AddUserToGroup.g.cs
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\obj\Debug\net8.0-windows\Pages\AddUserToGroupPage.g.cs
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\obj\Debug\net8.0-windows\Pages\Add_User.g.cs
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\obj\Debug\net8.0-windows\Pages\InterestGroups.g.cs
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\obj\Debug\net8.0-windows\Pages\Main.g.cs
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\obj\Debug\net8.0-windows\Pages\RoleUsers.g.cs
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\obj\Debug\net8.0-windows\Pages\User_Profile.g.cs
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\obj\Debug\net8.0-windows\Pages\View_Role.g.cs
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\obj\Debug\net8.0-windows\EF_Core_Content.g.cs
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\obj\Debug\net8.0-windows\GeneratedInternalTypeHelper.g.cs
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\obj\Debug\net8.0-windows\EF_Core_MarkupCompile.cache
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\obj\Debug\net8.0-windows\EF_Core_MarkupCompile.lref
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\obj\Debug\net8.0-windows\EF_Core.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\obj\Debug\net8.0-windows\refint\EF_Core.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\obj\Debug\net8.0-windows\EF_Core.pdb
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\EF_Core.exe
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\EF_Core.deps.json
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\EF_Core.runtimeconfig.json
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\EF_Core.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\EF_Core.pdb
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\Azure.Core.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\Azure.Identity.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\Humanizer.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\MaterialDesignColors.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\MaterialDesignThemes.Wpf.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\Microsoft.Build.Locator.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyModel.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\Microsoft.Identity.Client.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Logging.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Tokens.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\Microsoft.SqlServer.Server.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\Microsoft.Xaml.Behaviors.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\Mono.TextTemplating.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\System.ClientModel.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\System.Composition.AttributedModel.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\System.Composition.Convention.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\System.Composition.Hosting.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\System.Composition.Runtime.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\System.Composition.TypedParts.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\System.Diagnostics.DiagnosticSource.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\System.Formats.Asn1.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\System.IO.Pipelines.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\System.Memory.Data.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\System.Runtime.Caching.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\System.Text.Encodings.Web.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\System.Text.Json.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\bin\Debug\net8.0-windows\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\obj\Debug\net8.0-windows\App.baml
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\obj\Debug\net8.0-windows\Pages\AddUserToGroup.baml
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\obj\Debug\net8.0-windows\Pages\AddUserToGroupPage.baml
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\obj\Debug\net8.0-windows\Pages\Add_User.baml
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\obj\Debug\net8.0-windows\Pages\InterestGroups.baml
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\obj\Debug\net8.0-windows\Pages\Main.baml
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\obj\Debug\net8.0-windows\Pages\RoleUsers.baml
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\obj\Debug\net8.0-windows\Pages\User_Profile.baml
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\obj\Debug\net8.0-windows\Pages\View_Role.baml
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\obj\Debug\net8.0-windows\EF_Core.g.resources
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\obj\Debug\net8.0-windows\EF_Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\obj\Debug\net8.0-windows\EF_Core.AssemblyInfoInputs.cache
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\obj\Debug\net8.0-windows\EF_Core.AssemblyInfo.cs
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\obj\Debug\net8.0-windows\EF_Core.csproj.CoreCompileInputs.cache
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\obj\Debug\net8.0-windows\EF_Core.csproj.Up2Date
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\obj\Debug\net8.0-windows\EF_Core.genruntimeconfig.cache
+C:\Users\shugu\OneDrive\Рабочий стол\PR_14\obj\Debug\net8.0-windows\ref\EF_Core.dll

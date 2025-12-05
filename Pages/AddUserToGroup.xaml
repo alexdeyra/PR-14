@@ -1,0 +1,47 @@
+﻿<Page x:Class="EF_Core.Pages.AddUserToGroup"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:EF_Core.Pages"
+      mc:Ignorable="d" 
+      d:DesignHeight="400" d:DesignWidth="500"
+      Title="Добавить пользователя в группу"
+      Background="White">
+
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock Grid.Row="0" Text="Добавить пользователя в группу" FontSize="18" FontWeight="Bold" Margin="0,0,0,20"/>
+
+        <StackPanel Grid.Row="1">
+            <TextBlock Text="{Binding GroupTitle, StringFormat='Группа: {0}'}" FontWeight="Bold" Margin="0,0,0,15"/>
+
+            <StackPanel Margin="0,0,0,15">
+                <Label Content="Выберите пользователя*"/>
+                <ComboBox x:Name="UsersComboBox"
+                          ItemsSource="{Binding UserService.Users}"
+                          DisplayMemberPath="Login"
+                          SelectedItem="{Binding SelectedUser}"/>
+            </StackPanel>
+
+            <StackPanel Margin="0,0,0,15">
+                <Label Content="Дата вступления*"/>
+                <DatePicker SelectedDate="{Binding JoinedAt}" SelectedDateFormat="Short"/>
+            </StackPanel>
+
+            <StackPanel Margin="0,0,0,15">
+                <CheckBox Content="Назначить модератором" IsChecked="{Binding IsModerator}"/>
+            </StackPanel>
+        </StackPanel>
+
+        <StackPanel Grid.Row="2" Orientation="Horizontal" HorizontalAlignment="Right">
+            <Button Content="Добавить" Click="Add_Click" Padding="10,5" Margin="0,0,10,0"/>
+            <Button Content="Отмена" Click="Cancel_Click" Padding="10,5"/>
+        </StackPanel>
+    </Grid>
+</Page>
